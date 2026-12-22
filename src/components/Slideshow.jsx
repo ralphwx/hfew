@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { assetUrl } from '../assetUrl.js'
 import { useLanguage } from '../i18n.jsx'
 
 const INTERVAL_MS = 6000
@@ -54,7 +55,7 @@ export default function Slideshow({ slides }) {
             })}
             inert={index !== current}
           >
-            <img src={image} alt={t(alt)} />
+            <img src={assetUrl(image)} alt={t(alt)} />
             <div className="slide-text">
               <div className="container">
                 <h2>{t(title)}</h2>

@@ -42,4 +42,6 @@ The first visit uses the browser's language preference, with English as the defa
 
 ## Deploying
 
-The host must serve `index.html` for unknown paths, so that links such as `/about` work when opened directly.
+Every push to `main` builds the site and publishes it to https://ralphwx.github.io/hfew/ (see `.github/workflows/deploy.yml`). In the repository's Settings → Pages, Source must be set to GitHub Actions.
+
+To move to a custom domain, change `base` in `vite.config.js` to `'/'`.
